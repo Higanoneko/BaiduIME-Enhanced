@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name" translatable="false">BaiduIME-Enhanced</string>
+    <string name="description">精简百度输入法标准版的智能工具、社区、推广和后台统计。可在输入法设置中调整剪贴板与常用语上限，管理应用内升级和桌面图标。</string>
+</resources>
